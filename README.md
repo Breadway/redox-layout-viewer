@@ -56,3 +56,11 @@ The snapshot is optional and is mainly there for compatibility with tools that e
 ## Notes
 
 The code is intentionally self-contained. If you want to use a different keyboard, adjust the VID/PID arguments or extend the device discovery logic in `src/main.rs`.
+
+## License
+
+The source code in this repository is licensed under the MIT License; see
+[LICENSE](LICENSE).
+
+Third-party components and their licences are listed in
+[THIRD_PARTY.md](THIRD_PARTY.md).
